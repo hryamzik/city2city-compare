@@ -11,7 +11,7 @@ type Props = {
 export function PlaceTabBar({ session, onSelect, onAdd, onRename, onClose }: Props) {
   return (
     <header className="tab-bar">
-      <strong className="brand">map-compare</strong>
+      <strong className="brand">city2city compare</strong>
       {session.placeTabs.map((tab: PlaceTab) => (
         <div
           key={tab.id}
